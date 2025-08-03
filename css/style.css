@@ -1,0 +1,164 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #e6ecf3, #608ab4);
+  color: #2c3e50;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.navbar {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.nav-link {
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #ff8c00 !important;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('../images/hero-bg.jpg') center/cover no-repeat;
+  height: 100vh;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 20px;
+  color: #e0e0e0;
+}
+
+.hero a.btn {
+  padding: 12px 25px;
+  font-weight: bold;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.hero a.btn:hover {
+  background-color: #ff8c00;
+  transform: scale(1.05);
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+#resume a.btn {
+  padding: 12px 25px;
+  font-weight: bold;
+  background-color: #ff8c00;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+#resume a.btn:hover {
+  background-color: #cc7000;
+  text-decoration: none;
+}
+
+#skills .progress {
+  height: 20px;
+  border-radius: 20px;
+  background-color: #ddd;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+#skills .progress-bar {
+  background: linear-gradient(to right, #ffb347, #ffcc33);
+  font-weight: bold;
+}
+
+#testimonials .card {
+  background-color: #ffffff;
+  border-left: 5px solid #ff8c00;
+  border-radius: 15px;
+  font-style: italic;
+}
+
+#contact form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+#contact button.btn {
+  background-color: #ff8c00;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+#contact button.btn:hover {
+  background-color: #cc7000;
+}
+
+footer {
+  font-size: 14px;
+}
+footer a {
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #ff8c00;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  #skills .progress {
+    height: 16px;
+  }
+
+  #contact form {
+    padding: 20px;
+  }
+
+  section {
+    padding: 40px 15px;
+  }
+}
